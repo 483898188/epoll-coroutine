@@ -6,6 +6,10 @@ Exemple echo server with in the main.cc
 
 
 
+https://chatgpt.com/s/cx_6b16669921b081919adda9d542bafa3e
+
+
+
 # 主要目的
 封装了 Linux 的非阻塞 I/O 系统调用和 epoll，当 I/O 未就绪时，挂起的是“协程”（释放线程所有权），然后把文件描述符（fd）丢给 epoll 去监听；当 epoll 监听到事件后，再由事件循环去恢复“协程”。
 
